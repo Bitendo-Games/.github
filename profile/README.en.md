@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Play a round. Change one rule. Make a retro game of your own.</strong>
+  <strong>Build，Play&amp;Remix</strong>
 </p>
 
 <p align="center">
@@ -16,19 +16,19 @@
   <img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/launch/cover-en.webp" width="672" alt="BitBoy cartridges for Catnap, Tokyo 2048 and Mr. Bean’s Car">
 </p>
 
-Pick a cartridge and play a round in your browser. Then look closely at one decision. In Catnap, a single cat can span two rows. If you clear both at once, how many cats should you collect? Catnap counts it once. Tracking each cat lets the game lift it off the board in one piece.
+**Bitendo is a game console in your browser.** A cartridge can hold a short game, an interactive exhibit or a pixel model you can turn with your fingertips. Open a friend’s link on your phone or computer to play. Swap cartridges to try something new.
 
 ## Start here
 
-- **Play a game.** Pick a cartridge on [Bitendo](https://bitendo.online/) and try the keyboard, touch controls or the BitBoy virtual handheld.
-- **Study a mechanic.** Read [Making seven games](https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/docs/games.md) to see why a move in Tokyo 2048 gets riskier at night and how Coffee Timing prevents a single action from scoring twice.
-- **Make your own.** Install [Retro Game Creator](https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md) to build a short, replayable round with Codex. You can also bring an existing HTML game to BitBoy and prepare English and Chinese covers, controls and submission packages.
+- **Build a cartridge.** Create with your usual tools or install [Retro Game Creator](https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md) to work with Codex. Add a cover and controls, then share the link with friends after publishing.
+- **Play in your browser.** Pick a cartridge on [Bitendo](https://bitendo.online/). Find a gap for the orange cat in Catnap, then switch to Tokyo 2048 and merge corner shops until you reach Tokyo Tower.
+- **Remix a model.** Download a [Remix kit](https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/skills/bitendo-retro-game-creator/references/model-remix.md) whose creator allows adaptations. Move a pixel car into your own neighborhood, keep its working doors and design a new delivery route. Follow the license and credit the creator.
 
 ## Try asking Codex
 
 > Make a rooftop delivery game. Hold to charge and release to jump. Start with two rooftops and let me retry instantly.
 
-> Put my pixel shops on a board. Merge two identical shops into a mall and show me the first upgrade.
+> I have a pixel car kit licensed for remixing. Keep the door animation and credits, then let me try one delivery from the station to the shop.
 
 > Turn my game into a BitBoy cartridge. Give me a local preview so I can try playing with one hand.
 
